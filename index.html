@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Farul și Orașul</title>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+<header><h1 id="gameTitle">Farul și Orașul</h1><div class="hr"><span id="coins"></span><div class="langWrap"><button class="link langBtn" id="langBtn" aria-haspopup="true" aria-expanded="false">EN ▾</button><div class="langMenu" id="langMenu" hidden><button data-lang="ro">Română</button><button data-lang="en">English</button></div></div><button class="link" id="sk"></button><button class="link" id="mn">Meniu</button></div></header>
+<div class="stage" id="stage" data-mode="menu"><canvas id="cv" aria-label="Scenă 3D"></canvas><button id="skipb" class="skipb">Sari peste scenă</button><button id="prompt" class="prompt"></button>
+<div class="pad" id="pad"><button data-k="w">▲</button><button data-k="a">◀</button><button data-k="s">▼</button><button data-k="d">▶</button></div></div>
+<main class="panel" id="ui"></main>
+<details class="panel"><summary id="narratorTitle">Narator</summary><p><button id="tog"></button> <button id="again"></button></p><label for="gsel" id="genderLabel">Gen voce</label><select id="gsel"><option value="female">Femeie</option><option value="male">Bărbat</option></select><label for="vsel" id="voiceLabel">Voce</label><select id="vsel"></select></details>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
